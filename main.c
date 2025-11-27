@@ -6,11 +6,23 @@
 #define MATRIX_ROWS 8
 #define MATRIX_COLS 5
 
+// Добавляем проверку на ОС до начала функции main
+#ifdef _WIN32
+    #define OS "Windows"
+#elif defined(__linux__)
+    #define OS "Linux"
+#else
+    #define OS "Unsupported OS"
+#endif
+
 int main(void) {
     int array[ARRAY_SIZE];
     int matrix[MATRIX_ROWS][MATRIX_COLS];
     int choice;
-    
+
+    // Выводим сообщение о текущей ОС
+    printf("Running on %s\n", OS);
+
     while (1) {
         printf("\n--- MENU ---\n");
         printf("1. Rabota s massivom A[35]\n");
@@ -52,6 +64,6 @@ int main(void) {
                 printf("Nevernyj vybor! Poprobujte snova.\n");
         }
     }
-    
+
     return 0;
 }

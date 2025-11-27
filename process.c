@@ -9,6 +9,12 @@ ArrayExtremum find_array_extremum(const int *arr, int size) {
     result.min_index = 0;
     result.max_index = 0;
     
+    #ifdef WIN32
+    printf("Windows OS detected in find_array_extremum\n");
+    #elif defined(__linux__)
+    printf("Linux OS detected in find_array_extremum\n");
+    #endif
+
     for (int i = 0; i < size; i++) {
         if (arr[i] < result.min_value) {
             result.min_value = arr[i];
@@ -32,6 +38,12 @@ MatrixExtremum find_matrix_extremum(const int matrix[][5], int rows, int cols) {
     result.max_row = 0;
     result.max_col = 0;
     
+    #ifdef WIN32
+    printf("Windows OS detected in find_matrix_extremum\n");
+    #elif defined(__linux__)
+    printf("Linux OS detected in find_matrix_extremum\n");
+    #endif
+
     for (int i = 0; i < rows; i++) {
         for (int j = 0; j < cols; j++) {
             if (matrix[i][j] < result.min_value) {

@@ -6,6 +6,15 @@
 void input_array(int *arr, int size) {
     printf("Generaciya massiva A[%d] sluchajnymi chislami ot -50 do 50...\n", size);
     srand(time(NULL));
+
+    #ifdef WIN32
+    // Windows-specific code
+    printf("Windows OS detected in input_array\n");
+    #elif defined(__linux__)
+    // Linux-specific code
+    printf("Linux OS detected in input_array\n");
+    #endif
+
     for (int i = 0; i < size; i++) {
         arr[i] = (rand() % 101) - 50;
     }
