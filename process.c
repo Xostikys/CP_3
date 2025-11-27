@@ -9,10 +9,10 @@ ArrayExtremum find_array_extremum(const int *arr, int size) {
     result.min_index = 0;
     result.max_index = 0;
     
-    #ifdef WIN32
-    printf("Windows OS detected in find_array_extremum\n");
-    /*#elif defined(__linux__)
-    printf("Linux OS detected in find_array_extremum\n");*/
+    /*#ifdef WIN32
+    printf("Windows OS detected in find_array_extremum\n");*/
+    #ifdef defined(__linux__)
+    printf("Linux OS detected in find_array_extremum\n");
     #endif
 
     for (int i = 0; i < size; i++) {
