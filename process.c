@@ -11,8 +11,8 @@ ArrayExtremum find_array_extremum(const int *arr, int size) {
     
     #ifdef WIN32
     printf("Windows OS detected in find_array_extremum\n");
-    #elif defined(__linux__)
-    printf("Linux OS detected in find_array_extremum\n");
+    /*#elif defined(__linux__)
+    printf("Linux OS detected in find_array_extremum\n");*/
     #endif
 
     for (int i = 0; i < size; i++) {

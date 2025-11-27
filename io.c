@@ -10,9 +10,9 @@ void input_array(int *arr, int size) {
     #ifdef WIN32
     // Windows-specific code
     printf("Windows OS detected in input_array\n");
-    #elif defined(__linux__)
+    /*#elif defined(__linux__)
     // Linux-specific code
-    printf("Linux OS detected in input_array\n");
+    printf("Linux OS detected in input_array\n");*/
     #endif
 
     for (int i = 0; i < size; i++) {

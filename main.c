@@ -9,10 +9,10 @@
 // Добавляем проверку на ОС до начала функции main
 #ifdef _WIN32
     #define OS "Windows"
-#elif defined(__linux__)
+/*#elif defined(__linux__)
     #define OS "Linux"
 #else
-    #define OS "Unsupported OS"
+    #define OS "Unsupported OS"*/
 #endif
 
 int main(void) {
